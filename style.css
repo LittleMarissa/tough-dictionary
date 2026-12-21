@@ -64,4 +64,6 @@ table.detail th,table.detail td{border-bottom:1px solid var(--line);
 table.detail th{width:9.5rem;color:var(--accent2);white-space:nowrap}
 #modalLinks{margin-top:.9rem;font-size:.9rem}
 #modalLinks a{color:var(--accent);word-break:break-all}
+#modalLinks a.edit-btn{display:inline-block;background:var(--accent);color:#fff;
+  padding:.55rem 1rem;border-radius:999px;text-decoration:none;font-weight:bold}
 @media(max-width:560px){.hero h1{font-size:2rem}table.detail th{width:7rem}}

@@ -124,6 +124,14 @@ function openModal(it){
     tr.appendChild(th); tr.appendChild(td); tbl.appendChild(tr);
   });
   var ml=document.getElementById("modalLinks"); ml.innerHTML="";
+  var ep=document.createElement("p");
+  var ea=document.createElement("a");
+  var body="## 対象の項目\n"+r.title+"\n\n## 提供する情報\n- 作品名:\n- 巻・頁:\n- 発言者:\n- 場面の説明:\n\n## 根拠\n（原作で確認した、二次資料のURL、など）\n\n## クレジット表記\n（希望する名前。不要な場合は「不要」と書いてください）\n";
+  ea.href="https://github.com/LittleMarissa/tough-dictionary/issues/new?title="+encodeURIComponent("[情報提供] "+r.title)+"&body="+encodeURIComponent(body);
+  ea.textContent="この項目について情報提供・修正提案する";
+  ea.className="edit-btn";
+  ea.target="_blank"; ea.rel="noopener noreferrer";
+  ep.appendChild(ea); ml.appendChild(ep);
   if(r.links.length){
     var h=document.createElement("p"); h.textContent="出典リンク："; ml.appendChild(h);
     r.links.forEach(function(u){
@@ -133,13 +141,6 @@ function openModal(it){
       p.appendChild(a); ml.appendChild(p);
     });
   }
-  var ep=document.createElement("p");
-  var ea=document.createElement("a");
-  var body="## 対象の項目\n"+r.title+"\n\n## 提供する情報\n- 作品名:\n- 巻・頁:\n- 発言者:\n- 場面の説明:\n\n## 根拠\n（原作で確認した、二次資料のURL、など）\n\n## クレジット表記\n（希望する名前。不要な場合は「不要」と書いてください）\n";
-  ea.href="https://github.com/LittleMarissa/tough-dictionary/issues/new?title="+encodeURIComponent("[情報提供] "+r.title)+"&body="+encodeURIComponent(body);
-  ea.textContent="この項目について情報提供・修正提案する";
-  ea.target="_blank"; ea.rel="noopener noreferrer";
-  ep.appendChild(ea); ml.appendChild(ep);
   backdrop.hidden=false;
 }
 document.getElementById("modalClose").onclick=function(){backdrop.hidden=true;};

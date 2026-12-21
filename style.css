@@ -1,0 +1,66 @@
+:root{
+  --bg:#f4efe4; --paper:#fbf7ec; --ink:#2b2418; --muted:#6f6350;
+  --accent:#7a2e1d; --accent2:#2e4a3a; --line:#d8cbb0; --card:#fffdf6;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;line-height:1.7}
+.hero{background:linear-gradient(160deg,#2e4a3a,#1d3327 60%,#16261d);color:#f4efe4;
+  padding:2.6rem 1rem 2rem;text-align:center;border-bottom:4px solid var(--accent)}
+.kicker{letter-spacing:.35em;font-size:.8rem;color:#cbbf9f;margin:0}
+.hero h1{font-size:2.6rem;margin:.3rem 0;letter-spacing:.18em}
+.subtitle{margin:.2rem auto;max-width:36rem}
+.meta{color:#cbbf9f;font-size:.9rem}
+.tabs{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center;
+  padding:.8rem .6rem;background:var(--paper);border-bottom:1px solid var(--line);
+  position:sticky;top:0;z-index:5}
+.tabs button{font:inherit;font-size:.95rem;padding:.35rem .9rem;border:1px solid var(--line);
+  border-radius:999px;background:#fff;color:var(--ink);cursor:pointer}
+.tabs button.active{background:var(--accent);border-color:var(--accent);color:#fff}
+main{max-width:960px;margin:0 auto;padding:1.2rem 1rem 2.5rem}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:10px;
+  padding:1.1rem 1.3rem;margin-bottom:1.1rem}
+.panel h2{margin-top:0;color:var(--accent2);font-size:1.25rem;
+  border-bottom:2px solid var(--line);padding-bottom:.3rem}
+.legend{list-style:none;padding:0}
+.legend li{margin:.45rem 0}
+.badge{display:inline-block;font-size:.78rem;padding:.08rem .55rem;border-radius:999px;
+  color:#fff;vertical-align:middle;white-space:nowrap}
+.b-official{background:#2e4a3a}.b-secondary{background:#8a6d2f}
+.b-unconfirmed{background:#7a2e1d}.b-other{background:#6f6350}
+.note{color:var(--muted);font-size:.92rem}
+.counts{display:flex;flex-wrap:wrap;gap:.6rem}
+.counts .c{background:#fff;border:1px solid var(--line);border-radius:8px;
+  padding:.5rem .9rem;cursor:pointer}
+.counts .c b{font-size:1.2rem;color:var(--accent)}
+.toolbar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.6rem}
+.toolbar input[type=search]{flex:1 1 240px;font:inherit;padding:.55rem .8rem;
+  border:1px solid var(--line);border-radius:8px;background:#fff}
+.toolbar select{font:inherit;padding:.55rem;border:1px solid var(--line);
+  border-radius:8px;background:#fff}
+.result-count{color:var(--muted);font-size:.92rem;margin:.2rem 0 .8rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:.8rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.9rem 1rem;cursor:pointer;text-align:left;font:inherit;width:100%}
+.card:hover{border-color:var(--accent)}
+.card .t{font-weight:bold;font-size:1.05rem;margin:0 0 .3rem}
+.card .s{color:var(--muted);font-size:.9rem;margin:.2rem 0}
+.more{display:block;margin:1.2rem auto;font:inherit;padding:.55rem 2rem;
+  border:1px solid var(--accent);color:var(--accent);background:#fff;
+  border-radius:999px;cursor:pointer}
+footer{border-top:1px solid var(--line);background:var(--paper);
+  padding:1.4rem 1rem;text-align:center;color:var(--muted);font-size:.9rem}
+.modal-backdrop{position:fixed;inset:0;background:rgba(20,16,8,.55);
+  display:flex;align-items:flex-start;justify-content:center;padding:4vh 1rem;z-index:10}
+.modal{background:var(--paper);border-radius:12px;max-width:640px;width:100%;
+  max-height:90vh;overflow:auto;padding:1.4rem 1.5rem;position:relative}
+.modal h2{margin:0 2rem .4rem 0;font-size:1.35rem}
+.modal-close{position:absolute;top:.6rem;right:.9rem;font-size:1.5rem;
+  background:none;border:none;cursor:pointer;color:var(--muted)}
+table.detail{width:100%;border-collapse:collapse;margin-top:.6rem}
+table.detail th,table.detail td{border-bottom:1px solid var(--line);
+  padding:.45rem .5rem;text-align:left;vertical-align:top;font-size:.95rem}
+table.detail th{width:9.5rem;color:var(--accent2);white-space:nowrap}
+#modalLinks{margin-top:.9rem;font-size:.9rem}
+#modalLinks a{color:var(--accent);word-break:break-all}
+@media(max-width:560px){.hero h1{font-size:2rem}table.detail th{width:7rem}}

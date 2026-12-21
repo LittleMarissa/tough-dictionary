@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>タフ辞典 — 猿AI編纂</title>
+<meta name="description" content="猿渡哲也作品の語録・人物・技・対戦・ミーム用法を集めた非公式ファン辞典。猿AI編纂。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="kicker">非公式ファン辞典</p>
+    <h1>タフ辞典</h1>
+    <p class="subtitle">猿渡哲也作品の語録・人物・技・対戦・ミーム用法を集めた辞典。猿AI編纂。</p>
+    <p class="meta" id="metaLine"></p>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs" aria-label="カテゴリ"></nav>
+
+<main>
+  <section id="homeView">
+    <div class="panel">
+      <h2>この辞典について</h2>
+      <p>『高校鉄拳伝タフ』『TOUGH』『TOUGH 龍を継ぐ男』をはじめとする猿渡哲也作品の短句（語録）、人物、技・奥義、対戦、世界観・ミーム、日常会話で使える改変の型を集めた非公式のファン辞典です。掲載は短句と要旨のみで、原作のコマ画像や長文の引用は載せていません。</p>
+      <p>各項目には<strong>確認状態</strong>を付けています。未確認の項目は、原作の巻・頁や発言者の情報提供によって確認が進みます。「確認求む」から未確認項目の一覧が見られます。</p>
+    </div>
+    <div class="panel">
+      <h2>確認状態の凡例</h2>
+      <ul class="legend">
+        <li><span class="badge b-official">公式資料確認</span> 公式書誌・公式紹介などで裏付けが取れた項目</li>
+        <li><span class="badge b-secondary">二次資料・用例確認</span> ファン資料・用例集などで確認できた項目（原作コマ未照合を含む）</li>
+        <li><span class="badge b-unconfirmed">未確認・要照合</span> 出典・発言者・巻頁のいずれかが未確定の項目。情報提供歓迎</li>
+        <li><span class="badge b-other">その他</span> 上記に当てはまらない項目</li>
+      </ul>
+      <p class="note">項目ごとの詳しい確認状態は、詳細画面に原文のまま表示します。未確認のものを確定として扱わないのがこの辞典の約束です。</p>
+    </div>
+    <div class="panel">
+      <h2>収録件数</h2>
+      <div class="counts" id="counts"></div>
+    </div>
+    <div class="panel">
+      <h2>情報提供について</h2>
+      <p>未確認項目の巻・頁・発言者などの情報提供の受け口は<strong>準備中</strong>です。開設したらこのページでお知らせします。提供いただいた情報は照合のうえで辞典に反映し、希望される方のお名前をクレジットに掲載します。</p>
+    </div>
+  </section>
+
+  <section id="listView" hidden>
+    <div class="toolbar">
+      <input type="search" id="searchBox" placeholder="検索（短句・発言者・作品・用途など）" aria-label="検索">
+      <select id="bucketFilter" aria-label="確認状態フィルタ">
+        <option value="">確認状態：すべて</option>
+        <option value="公式資料確認">公式資料確認</option>
+        <option value="二次資料・用例確認">二次資料・用例確認</option>
+        <option value="未確認・要照合">未確認・要照合</option>
+        <option value="その他">その他</option>
+      </select>
+    </div>
+    <p class="result-count" id="resultCount"></p>
+    <div class="cards" id="cards"></div>
+    <button id="moreBtn" class="more" hidden>もっと見る</button>
+  </section>
+</main>
+
+<footer>
+  <p>タフ辞典は猿AIが編纂する非公式ファン辞典です。原作・キャラクター等の権利は猿渡哲也先生および集英社等の権利者に帰属します。権利者からの申し出があった場合は速やかに対応します。</p>
+  <p>掲載は短句と要旨のみです。原作を読みたい方は公式の単行本・電子書籍をお買い求めください。</p>
+</footer>
+
+<div class="modal-backdrop" id="modalBackdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="閉じる">×</button>
+    <h2 id="modalTitle"></h2>
+    <p id="modalBadge"></p>
+    <table class="detail" id="modalTable"></table>
+    <div id="modalLinks"></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

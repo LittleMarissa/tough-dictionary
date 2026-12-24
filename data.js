@@ -2,8 +2,8 @@ window.DICTIONARY_DATA = {
  "meta": {
   "title": "タフ辞典",
   "editor": "猿AI",
-  "version": "Ver.12.8",
-  "total": 1327
+  "version": "Ver.12.9",
+  "total": 1328
  },
  "categories": [
   {
@@ -16445,7 +16445,7 @@ window.DICTIONARY_DATA = {
     "確認状態",
     "出典"
    ],
-   "count": 135,
+   "count": 136,
    "records": [
     {
      "title": "宮沢熹一",
@@ -18512,6 +18512,21 @@ window.DICTIONARY_DATA = {
       "https://wpb.shueisha.co.jp/comic/tough/20261116-133528/"
      ],
      "status": "二次資料照合／原作未照合",
+     "bucket": "二次資料・用例確認"
+    },
+    {
+     "title": "ドクター・クリス",
+     "fields": {
+      "ID": "V128-P001",
+      "人物名": "ドクター・クリス",
+      "所属・流派": "ガルシアのプロジェクト（『高校鉄拳伝タフ』）",
+      "特徴": "ガルシアのプロジェクトに参加する女性科学者。兵器として育てられたガルシアに母性的な愛情を向け、人間らしい感情・「心」が芽生えるきっかけとなった。ギルモア博士の意向で暗殺者に狙撃され死亡する。",
+      "確認状態": "二次資料確認／原作コマ未照合"
+     },
+     "links": [
+      "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A0%A1%E9%89%84%E6%8B%B3%E4%BC%9D%E3%82%BF%E3%83%95"
+     ],
+     "status": "二次資料確認／原作コマ未照合",
      "bucket": "二次資料・用例確認"
     }
    ]
